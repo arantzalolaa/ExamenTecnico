@@ -1,0 +1,7 @@
+{
+  "name": "ExamenTecnico",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
